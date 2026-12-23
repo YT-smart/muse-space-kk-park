@@ -1,0 +1,76 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797952178023,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797952178023,
+      "tag": "0002_office_employees_dispatches",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797952256206,
+      "tag": "0003_subtasks_discussion_approval",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1797953253748,
+      "tag": "0004_remove_okada_employee",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1797953425183,
+      "tag": "0005_add_muse4_employee",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1797953603402,
+      "tag": "0006_muse4_snapshot",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1797954135890,
+      "tag": "0007_rename_space_to_muse_kk_park",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1797955301098,
+      "tag": "0008_add_group_chat_messages",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1797955910674,
+      "tag": "0009_group_message_handled_and_agent_dispatch",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1797956294088,
+      "tag": "0010_dispatch_source_chat_no_approval",
+      "breakpoints": true
+    }
+  ]
+}

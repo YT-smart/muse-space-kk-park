@@ -1,0 +1,1 @@
+ALTER TABLE dispatches ADD COLUMN source TEXT NOT NULL DEFAULT 'formal';

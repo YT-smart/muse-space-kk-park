@@ -1,0 +1,1 @@
+-- 示例数据由 server/src/actions.ts 的 SEED 写入，本迁移无结构变更

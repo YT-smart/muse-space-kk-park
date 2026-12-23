@@ -1,0 +1,18 @@
+{
+  "spec": "1",
+  "name": "muse kk园区",
+  "version": "1.0.0",
+  "category": "办公",
+  "tags": [
+    "3D办公室",
+    "多账号",
+    "派活",
+    "群聊",
+    "状态监控"
+  ],
+  "summary": "3D 办公室里管多个 Muse 员工：看状态、派活、群聊汇报",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "sources": [],
+  "shareUrl": "https://muse.ai/s/yi-tai-maxzong-cai-ban-gong-shi-nxv795xrxcxbglxh/T8VWT0c_C4YSvT4EB2E71V4c332pL7-Hrt7a7KXnQhk"
+}

@@ -1,0 +1,8 @@
+{
+  "description": "A 3D president's office dashboard for monitoring connected Muse employee accounts, their quota, video allowance and work status, and dispatching tasks to them.",
+  "entry": "client/dist/index.html",
+  "name": "muse kk园区",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "muse-kk-park"
+}
